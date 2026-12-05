@@ -1,0 +1,275 @@
+{
+  "repo": {
+    "name": {
+      "en-US": "nekozame"
+    },
+    "description": {
+      "en-US": "nekozame's apps, built from their source and signed by purplekairi1312."
+    },
+    "icon": {
+      "en-US": {
+        "name": "/icons/repo-icon.png",
+        "sha256": "79542d29cf556e076b1db70815566f9e8ff5aee3742e3469d7ca8f51cc3770e0",
+        "size": 157796
+      }
+    },
+    "address": "https://purplekairi1312.github.io/fdroid/repo",
+    "timestamp": 1796439675000,
+    "categories": {
+      "Multimedia": {
+        "name": {
+          "en-US": "Multimedia"
+        }
+      }
+    }
+  },
+  "packages": {
+    "org.nekozame.tunes": {
+      "metadata": {
+        "added": 1796437045000,
+        "categories": [
+          "Multimedia"
+        ],
+        "issueTracker": "https://github.com/purplekairi1312/nekozame-tunes/issues",
+        "lastUpdated": 1796439670000,
+        "license": "GPL-3.0-or-later",
+        "sourceCode": "https://git.sr.ht/~purplekairi1312/nekozame-tunes",
+        "screenshots": {
+          "phone": {
+            "en-US": [
+              {
+                "name": "/org.nekozame.tunes/en-US/phoneScreenshots/1.png",
+                "sha256": "c5e304a2e61073e7311e0f0ab26b0c1e47939c6fdb682dd8b8f53bd9c1a1aa29",
+                "size": 372966
+              },
+              {
+                "name": "/org.nekozame.tunes/en-US/phoneScreenshots/2.png",
+                "sha256": "bf9c5fb8a7a730f44e0f72a4f50da2493aa54a8e20e8496172fb2eeed94b3f5d",
+                "size": 627979
+              },
+              {
+                "name": "/org.nekozame.tunes/en-US/phoneScreenshots/3.png",
+                "sha256": "5cc9c4ed288677a17580ffdeb26fdc4036032fd7789c8f5285afcab116eae6eb",
+                "size": 728582
+              },
+              {
+                "name": "/org.nekozame.tunes/en-US/phoneScreenshots/4.png",
+                "sha256": "d45af86a72f56f70d030b7a9c2b8ded4d24826bf2d67161109ea1a0648e5b7be",
+                "size": 650276
+              },
+              {
+                "name": "/org.nekozame.tunes/en-US/phoneScreenshots/5.png",
+                "sha256": "4e7b87497559b51a142347f5bd4b9e9d78073e0394242638cb4d7e12a943940a",
+                "size": 738331
+              },
+              {
+                "name": "/org.nekozame.tunes/en-US/phoneScreenshots/6.png",
+                "sha256": "6c7879577bff666efd406e4dccac3cb435e2f687f54a8ab7a74ee34834f95b50",
+                "size": 784130
+              },
+              {
+                "name": "/org.nekozame.tunes/en-US/phoneScreenshots/7.png",
+                "sha256": "6c7879577bff666efd406e4dccac3cb435e2f687f54a8ab7a74ee34834f95b50",
+                "size": 784130
+              }
+            ]
+          }
+        },
+        "authorName": "purplekairi1312",
+        "name": {
+          "en-US": "nekozame Tunes"
+        },
+        "summary": {
+          "en-US": "A Rust music player: streaming and your own files, no ads, no tracking"
+        },
+        "description": {
+          "en-US": "A music player written in Rust, for streaming and for your own files, that brings your music together in one place, with glass pages over a hand-made picture of a street at night, or over a picture of your own.\n\nWhere the music comes from (you pick which):\n- YouTube Music, with or without your account (with it: your likes and playlists, and, if you switch it on, your plays in its history)\n- Music files on the phone\n- Your own Subsonic or Jellyfin server\n- Bandcamp and SoundCloud, and your Bandcamp purchases\n- Internet radio and podcasts\n\nWhat it does:\n- Home: songs for you and new releases, from the artists you pick and what you play, with MusicBrainz and ListenBrainz data; with your account, YouTube Music's own picks for you too\n- Artist and album pages, a library with filters, long-press anything for more\n- A full player with the song's waveform as the seek bar, swipe for next, lyrics and the queue inside it\n- Sleep timer, playback speed, even loudness between songs, crossfade or exact gapless\n- Its own sound engine: 32-bit float at the song's own sample rate, a 10-band equalizer, mono and balance\n- Headphone correction with AutoEq's settings for your model, surround on headphones, and reverbs: the PlayStation's own, or places like a cave or a stone corridor\n- ListenBrainz, Libre.fm and Last.fm\n- Music files' details and cover set right from MusicBrainz, in the app only or written into the file\n- Stretch: a song slowed to many times its length without changing its pitch (Paulstretch)\n- MilkDrop as a visualizer behind the pages or in the player, with presets you can browse, search and keep, and a setting that reduces flashing\n- Classic Winamp skins (.wsz): the player becomes Winamp's windows and the whole app takes the skin's colours; skins can be fetched from the Winamp Skin Museum\n- Your listening: top artists, songs and albums, counted on the phone only\n- A home screen widget, and the usual controls on the lock screen and in notifications\n- Synced lyrics (lrclib.net), covers and proper names (MusicBrainz)\n- Downloads with tags and covers, and your Bandcamp purchases as bought\n- Light and dark themes, colours from the cover or from the phone, inverted colours and colour-blind palettes; phones and tablets\n\nNo ads and no tracking. Passwords stay in Android's keystore.\n\nNote: YouTube Music and SoundCloud are services that aren't free software, and the icon and the background picture are under CC BY-NC-SA 4.0. The code is GPL-3.0-or-later.\n"
+        },
+        "icon": {
+          "en-US": {
+            "name": "/org.nekozame.tunes/en-US/icon__bNI3gf-7DBmkTVcLzgQ26u7k5qstx0mtwD_ihzAwyI=.png",
+            "sha256": "fdb348de07feec306691355c2f3810dbabbb939aacb71d26b700ff8a1cc0c322",
+            "size": 31189
+          }
+        },
+        "preferredSigner": "0986cfcd0b4102d618c101de8beb6bca351441aadb3f807dcb1d67b83d6c248d"
+      },
+      "versions": {
+        "20070862c24ba10fbdd4d31c3ac6a619f0f99058634cd69071d653089ddd26c5": {
+          "added": 1796439670000,
+          "file": {
+            "name": "/org.nekozame.tunes_14.apk",
+            "sha256": "20070862c24ba10fbdd4d31c3ac6a619f0f99058634cd69071d653089ddd26c5",
+            "size": 49918853
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a"
+            ],
+            "versionName": "1.0.0-beta.12",
+            "versionCode": 14,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "0986cfcd0b4102d618c101de8beb6bca351441aadb3f807dcb1d67b83d6c248d"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+              },
+              {
+                "name": "android.permission.READ_MEDIA_AUDIO"
+              },
+              {
+                "name": "android.permission.READ_EXTERNAL_STORAGE",
+                "maxSdkVersion": 32
+              },
+              {
+                "name": "android.permission.WRITE_EXTERNAL_STORAGE",
+                "maxSdkVersion": 28
+              }
+            ]
+          },
+          "antiFeatures": {
+            "NonFreeAssets": {
+              "en-US": "The icon and the background picture are CC BY-NC-SA 4.0."
+            },
+            "NonFreeNet": {
+              "en-US": "Plays from YouTube Music, YouTube and SoundCloud, and asks Deezer for release dates, which aren't free services."
+            }
+          },
+          "whatsNew": {
+            "en-US": "- Library: the playlists' row goes away in one smooth move when you scroll the songs, instead of being cut through\n- Library's \"From\" row and Search's \"Only in\" row: the words scroll with the chips, so nothing gets cut off beside them\n- Library: the album button beside shuffle shows the library as albums (its songs gathered by album); tap one for its songs\n- Search: a source (Files, Bandcamp, YouTube…) and a kind (Songs, Albums, Playlists, All) can be picked together\n- Motion (Parallax, Depth) m"
+          }
+        },
+        "94be3032c2e50adf1c0df963a110ca390866dfc2038ecc89437d91c6c54519ba": {
+          "added": 1796438394000,
+          "file": {
+            "name": "/org.nekozame.tunes_13.apk",
+            "sha256": "94be3032c2e50adf1c0df963a110ca390866dfc2038ecc89437d91c6c54519ba",
+            "size": 49914053
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a"
+            ],
+            "versionName": "1.0.0-beta.11",
+            "versionCode": 13,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "0986cfcd0b4102d618c101de8beb6bca351441aadb3f807dcb1d67b83d6c248d"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+              },
+              {
+                "name": "android.permission.READ_MEDIA_AUDIO"
+              },
+              {
+                "name": "android.permission.READ_EXTERNAL_STORAGE",
+                "maxSdkVersion": 32
+              },
+              {
+                "name": "android.permission.WRITE_EXTERNAL_STORAGE",
+                "maxSdkVersion": 28
+              }
+            ]
+          },
+          "antiFeatures": {
+            "NonFreeAssets": {
+              "en-US": "The icon and the background picture are CC BY-NC-SA 4.0."
+            },
+            "NonFreeNet": {
+              "en-US": "Plays from YouTube Music, YouTube and SoundCloud, and asks Deezer for release dates, which aren't free services."
+            }
+          }
+        },
+        "4a0aefcf37c06d75c1320d0fe05c61f6f5b976c4d3184d191fac1dda1c5902a5": {
+          "added": 1796437045000,
+          "file": {
+            "name": "/org.nekozame.tunes_11.apk",
+            "sha256": "4a0aefcf37c06d75c1320d0fe05c61f6f5b976c4d3184d191fac1dda1c5902a5",
+            "size": 49932037
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a"
+            ],
+            "versionName": "1.0.0-beta.10",
+            "versionCode": 11,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "0986cfcd0b4102d618c101de8beb6bca351441aadb3f807dcb1d67b83d6c248d"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+              },
+              {
+                "name": "android.permission.READ_MEDIA_AUDIO"
+              },
+              {
+                "name": "android.permission.READ_EXTERNAL_STORAGE",
+                "maxSdkVersion": 32
+              },
+              {
+                "name": "android.permission.WRITE_EXTERNAL_STORAGE",
+                "maxSdkVersion": 28
+              }
+            ]
+          },
+          "antiFeatures": {
+            "NonFreeAssets": {
+              "en-US": "The icon and the background picture are CC BY-NC-SA 4.0."
+            },
+            "NonFreeNet": {
+              "en-US": "Plays from YouTube Music, YouTube and SoundCloud, and asks Deezer for release dates, which aren't free services."
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<fdroid>
+	<repo icon="repo-icon.png" name="nekozame" pubkey="30820500308202e8a003020102020900e227269b8b97b996300d06092a864886f70d01010b0500302d3111300f060355040a13086e656b6f7a616d65311830160603550403130f707572706c656b61697269313331323020170d3236313230323138303634375a180f32303534303431393138303634375a302d3111300f060355040a13086e656b6f7a616d65311830160603550403130f707572706c656b616972693133313230820222300d06092a864886f70d01010105000382020f003082020a02820201008dad163a65956de53133dd69a5a1d77b9d922cdec046ba72bb553ce63837949d66d57a019a33c12c2b3677833c655f075b70ea83f539866e77072cc2ecce9b8aaa30593d60c3e69c6d1138823c129c2d73fa9dd006f34628578567b93f36c22fa06bf3a1c67f0001c2f11db458ed72c08fd23b4bda4bc6cd37d924429ddaf7f7e3e83e554125a80036760734d9db99220d4d83db23f1cdfe6403efea64289222530c9d5f70e50b2e93a51b6073750266ef899f61559422cf6de3e0db648fec60e2285226b62e9c4432ed0db637e0465ed968a459b6022cb1947d3819e38fb624fa5676cba50ac502b75f61b22d275588eedaba25e6057979e4ad5e21de8ad66afaff99c8d662dfb48f8ac40c0671acee76dc035f9e8e125658b7875664234ccf9628225e5b09df5c15da1f86a93457cfcc01963e3204db3c0016469bbbae9ec03056ba385acb4596046ce4088e9ecae1b6407106305ae7c18443f87730cce26f70e880505da58f0c2715ac1211cb0a5d5dc8a4c56b0d7a0d3e5591b29b87d4c8a2560c99c74715f26a5872441498cd94fe7c4b56a1074bd867543f7a087b5cc7d31d33d05526a3601ba6c13dea3a405d5edafcacbe0f1581f5a9927e72789b1dcfb1b52f3d1cf9a2c35d9bccb8df5f5a7904bf0a3817a0f5f295286c001ff2b08fbf1cda9e182c2b4737d5610abc78144f41762fb722b13ff6834409161178b70203010001a321301f301d0603551d0e041604149d7b41b11df7a60fbb838816e56ba98669260196300d06092a864886f70d01010b05000382020100186b4ef955948583ab720cce000c9ecf86d8ddd52ad44fac075751cfdeea58d99069f22af5a1b315db4bb86fc9af4e953968d6844f8504c6b806deaf2fecdb506d5948333fd806154c12808b6e1911307f8296342f28416d8fb66e16905ff06c620293aa63b94c4ea3cbe8ad4825f678ea5aa2f31b278c1e28aff31b5a366b1cb49e85e95c32efa73e0d374e4d8cfaf0b23a61ab0b1708497a1adcad2ac7bb8ace5c3a362c40e658a3cb0c901a017b0f335bfc284741e28113e6a41a008e0821136b9a36381cd879c0202e94fc349c6450ea01e3d672195927b06d5fd43d62f2bde1a0c997d22a8c993e149aa33fb2477fc6d44d1352a43b3c5a3f80d2ad42f491be6dc94205d0baa8e1c958b24be9ca20f1a681cb9d0a1565aac4d9de59780609012b211483fb1e22b077510dd2cf224ad6b73622c42a31eb251788bfde99f10f047be127d79806d14b616a212e4f62026b667cc65433049650ef197fa91d2bbedd3d4002f438074970f34bfca4fd735c2511af28fc43937411493b16c88577e2a783aaa160bbcc2cd5669b5c67a24020c4643f5c14db7c86be9b9b12ca6a58da8c010c4cc3a5b442dee785b2e180841bafd2dfb02dad20a96e4e8c4a8b50e50eefa37d47aadef2050ebfd6365baaa91f6d2363acb6ee13551831b14e6ad0a2425304038ef395c4fdf4488212ff3c6222b169ad9c9d50e7ab2b7fb35ad54b60" timestamp="1796439675" url="https://purplekairi1312.github.io/fdroid/repo" version="20002">
+		<description>nekozame's apps, built from their source and signed by purplekairi1312.</description>
+	</repo>
+	<application id="org.nekozame.tunes">
+		<id>org.nekozame.tunes</id>
+		<added>2026-12-05</added>
+		<lastupdated>2026-12-05</lastupdated>
+		<name>nekozame Tunes</name>
+		<summary>A Rust music player: streaming and your own files, no ads, no tracking</summary>
+		<desc>A music player written in Rust, for streaming and for your own files, that brings your music together in one place, with glass pages over a hand-made picture of a street at night, or over a picture of your own.
+
+Where the music comes from (you pick which):
+- YouTube Music, with or without your account (with it: your likes and playlists, and, if you switch it on, your plays in its history)
+- Music files on the phone
+- Your own Subsonic or Jellyfin server
+- Bandcamp and SoundCloud, and your Bandcamp purchases
+- Internet radio and podcasts
+
+What it does:
+- Home: songs for you and new releases, from the artists you pick and what you play, with MusicBrainz and ListenBrainz data; with your account, YouTube Music's own picks for you too
+- Artist and album pages, a library with filters, long-press anything for more
+- A full player with the song's waveform as the seek bar, swipe for next, lyrics and the queue inside it
+- Sleep timer, playback speed, even loudness between songs, crossfade or exact gapless
+- Its own sound engine: 32-bit float at the song's own sample rate, a 10-band equalizer, mono and balance
+- Headphone correction with AutoEq's settings for your model, surround on headphones, and reverbs: the PlayStation's own, or places like a cave or a stone corridor
+- ListenBrainz, Libre.fm and Last.fm
+- Music files' details and cover set right from MusicBrainz, in the app only or written into the file
+- Stretch: a song slowed to many times its length without changing its pitch (Paulstretch)
+- MilkDrop as a visualizer behind the pages or in the player, with presets you can browse, search and keep, and a setting that reduces flashing
+- Classic Winamp skins (.wsz): the player becomes Winamp's windows and the whole app takes the skin's colours; skins can be fetched from the Winamp Skin Museum
+- Your listening: top artists, songs and albums, counted on the phone only
+- A home screen widget, and the usual controls on the lock screen and in notifications
+- Synced lyrics (lrclib.net), covers and proper names (MusicBrainz)
+- Downloads with tags and covers, and your Bandcamp purchases as bought
+- Light and dark themes, colours from the cover or from the phone, inverted colours and colour-blind palettes; phones and tablets
+
+No ads and no tracking. Passwords stay in Android's keystore.
+
+Note: YouTube Music and SoundCloud are services that aren't free software, and the icon and the background picture are under CC BY-NC-SA 4.0. The code is GPL-3.0-or-later.
+</desc>
+		<license>GPL-3.0-or-later</license>
+		<categories>Multimedia</categories>
+		<category>Multimedia</category>
+		<web></web>
+		<source>https://git.sr.ht/~purplekairi1312/nekozame-tunes</source>
+		<tracker>https://github.com/purplekairi1312/nekozame-tunes/issues</tracker>
+		<author>purplekairi1312</author>
+		<marketversion>1.0.0-beta.12</marketversion>
+		<marketvercode>14</marketvercode>
+		<antifeatures>NonFreeAssets,NonFreeNet</antifeatures>
+		<package>
+			<version>1.0.0-beta.12</version>
+			<versioncode>14</versioncode>
+			<apkname>org.nekozame.tunes_14.apk</apkname>
+			<hash type="sha256">20070862c24ba10fbdd4d31c3ac6a619f0f99058634cd69071d653089ddd26c5</hash>
+			<size>49918853</size>
+			<sdkver>26</sdkver>
+			<targetSdkVersion>36</targetSdkVersion>
+			<added>2026-12-05</added>
+			<sig>2625bc938ea3f58e4102191bbe47dbcf</sig>
+			<permissions>FOREGROUND_SERVICE,FOREGROUND_SERVICE_MEDIA_PLAYBACK,INTERNET,READ_EXTERNAL_STORAGE,READ_MEDIA_AUDIO,WAKE_LOCK,WRITE_EXTERNAL_STORAGE</permissions>
+			<uses-permission maxSdkVersion="32" name="android.permission.READ_EXTERNAL_STORAGE"/>
+			<uses-permission maxSdkVersion="28" name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+			<nativecode>arm64-v8a</nativecode>
+		</package>
+		<package>
+			<version>1.0.0-beta.11</version>
+			<versioncode>13</versioncode>
+			<apkname>org.nekozame.tunes_13.apk</apkname>
+			<hash type="sha256">94be3032c2e50adf1c0df963a110ca390866dfc2038ecc89437d91c6c54519ba</hash>
+			<size>49914053</size>
+			<sdkver>26</sdkver>
+			<targetSdkVersion>36</targetSdkVersion>
+			<added>2026-12-05</added>
+			<sig>2625bc938ea3f58e4102191bbe47dbcf</sig>
+			<permissions>FOREGROUND_SERVICE,FOREGROUND_SERVICE_MEDIA_PLAYBACK,INTERNET,READ_EXTERNAL_STORAGE,READ_MEDIA_AUDIO,WAKE_LOCK,WRITE_EXTERNAL_STORAGE</permissions>
+			<uses-permission maxSdkVersion="32" name="android.permission.READ_EXTERNAL_STORAGE"/>
+			<uses-permission maxSdkVersion="28" name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+			<nativecode>arm64-v8a</nativecode>
+		</package>
+		<package>
+			<version>1.0.0-beta.10</version>
+			<versioncode>11</versioncode>
+			<apkname>org.nekozame.tunes_11.apk</apkname>
+			<hash type="sha256">4a0aefcf37c06d75c1320d0fe05c61f6f5b976c4d3184d191fac1dda1c5902a5</hash>
+			<size>49932037</size>
+			<sdkver>26</sdkver>
+			<targetSdkVersion>36</targetSdkVersion>
+			<added>2026-12-05</added>
+			<sig>2625bc938ea3f58e4102191bbe47dbcf</sig>
+			<permissions>FOREGROUND_SERVICE,FOREGROUND_SERVICE_MEDIA_PLAYBACK,INTERNET,READ_EXTERNAL_STORAGE,READ_MEDIA_AUDIO,WAKE_LOCK,WRITE_EXTERNAL_STORAGE</permissions>
+			<uses-permission maxSdkVersion="32" name="android.permission.READ_EXTERNAL_STORAGE"/>
+			<uses-permission maxSdkVersion="28" name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+			<nativecode>arm64-v8a</nativecode>
+		</package>
+	</application>
+</fdroid>
