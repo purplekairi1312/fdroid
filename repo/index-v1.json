@@ -1,0 +1,197 @@
+{
+  "repo": {
+    "timestamp": 1797063020000,
+    "version": 20002,
+    "name": "nekozame",
+    "icon": "repo-icon.png",
+    "address": "https://purplekairi1312.github.io/fdroid/repo",
+    "description": "nekozame's apps, built from their source and signed by purplekairi1312."
+  },
+  "requests": {
+    "install": [],
+    "uninstall": []
+  },
+  "apps": [
+    {
+      "antiFeatures": [
+        "NonFreeAssets",
+        "NonFreeNet"
+      ],
+      "authorName": "purplekairi1312",
+      "categories": [
+        "Multimedia"
+      ],
+      "suggestedVersionName": "1.0.0-beta.15.1",
+      "suggestedVersionCode": "18",
+      "issueTracker": "https://github.com/purplekairi1312/nekozame-tunes/issues",
+      "license": "GPL-3.0-or-later",
+      "sourceCode": "https://git.sr.ht/~purplekairi1312/nekozame-tunes",
+      "added": 1796773438000,
+      "packageName": "org.nekozame.tunes",
+      "lastUpdated": 1797063015000,
+      "localized": {
+        "en-US": {
+          "description": "A music player written in Rust, for streaming and for your own files, that brings your music together in one place, with glass pages over a hand-made picture of a street at night, or over a picture of your own.\n\nWhere the music comes from (you pick which):\n- YouTube Music, with or without your account (with it: your likes and playlists, and, if you switch it on, your plays in its history)\n- Music files on the phone\n- Your own Subsonic or Jellyfin server\n- Bandcamp and SoundCloud, and your Bandcamp purchases\n- Internet radio and podcasts\n\nWhat it does:\n- Home: songs for you and new releases, from the artists you pick and what you play, with MusicBrainz and ListenBrainz data; with your account, YouTube Music's own picks for you too\n- Artist and album pages, a library with filters, long-press anything for more\n- A full player with the song's waveform as the seek bar, swipe for next, lyrics and the queue inside it\n- Sleep timer, playback speed, even loudness between songs, crossfade or exact gapless\n- Its own sound engine: 32-bit float at the song's own sample rate, a 10-band equalizer, mono and balance\n- Headphone correction with AutoEq's settings for your model, surround on headphones, and reverbs: the PlayStation's own, or places like a cave or a stone corridor\n- ListenBrainz, Libre.fm and Last.fm\n- Music files' details and cover set right from MusicBrainz, in the app only or written into the file\n- Stretch: a song slowed to many times its length without changing its pitch (Paulstretch)\n- MilkDrop as a visualizer behind the pages or in the player, with presets you can browse, search and keep, and a setting that reduces flashing\n- Classic Winamp skins (.wsz): the player becomes Winamp's windows and the whole app takes the skin's colours; skins can be fetched from the Winamp Skin Museum\n- Your listening: top artists, songs and albums, counted on the phone only\n- A home screen widget, and the usual controls on the lock screen and in notifications\n- Synced lyrics (lrclib.net), covers and proper names (MusicBrainz)\n- Downloads with tags and covers, and your Bandcamp purchases as bought\n- Light and dark themes, colours from the cover or from the phone, inverted colours and colour-blind palettes; phones and tablets\n\nNo ads and no tracking. Passwords stay in Android's keystore.\n\nNote: YouTube Music and SoundCloud are services that aren't free software, and the icon and the background picture are under CC BY-NC-SA 4.0. The code is GPL-3.0-or-later.\n",
+          "icon": "icon__bNI3gf-7DBmkTVcLzgQ26u7k5qstx0mtwD_ihzAwyI=.png",
+          "name": "nekozame Tunes",
+          "phoneScreenshots": [
+            "1.png",
+            "2.png",
+            "3.png",
+            "4.png",
+            "5.png",
+            "6.png",
+            "7.png"
+          ],
+          "summary": "A Rust music player: streaming and your own files, no ads, no tracking",
+          "whatsNew": "- A song you downloaded plays from its file, not the stream, wherever you find it (YouTube Music, Bandcamp, SoundCloud): matched by its artist and title or its MusicBrainz recording\n- Downloaded songs show a tick (the downloaded icon) next to where they're from, in every list\n- Downloading something again asks first: only the missing songs, or all again, replacing the files there\n- Your Navidrome/Subsonic or Jellyfin server's likes come into the app (its stars or favorites), and liking or unliki"
+        }
+      }
+    }
+  ],
+  "packages": {
+    "org.nekozame.tunes": [
+      {
+        "added": 1797063015000,
+        "apkName": "org.nekozame.tunes_18.apk",
+        "hash": "dc823f916801d80cc3292b558b80202fcadbc6c3bd14c68d543ac987aa62400a",
+        "hashType": "sha256",
+        "minSdkVersion": 26,
+        "nativecode": [
+          "arm64-v8a"
+        ],
+        "packageName": "org.nekozame.tunes",
+        "sig": "2625bc938ea3f58e4102191bbe47dbcf",
+        "signer": "0986cfcd0b4102d618c101de8beb6bca351441aadb3f807dcb1d67b83d6c248d",
+        "size": 52701905,
+        "targetSdkVersion": 36,
+        "uses-permission": [
+          [
+            "android.permission.INTERNET",
+            null
+          ],
+          [
+            "android.permission.WAKE_LOCK",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+            null
+          ],
+          [
+            "android.permission.READ_MEDIA_AUDIO",
+            null
+          ],
+          [
+            "android.permission.READ_EXTERNAL_STORAGE",
+            32
+          ],
+          [
+            "android.permission.WRITE_EXTERNAL_STORAGE",
+            28
+          ]
+        ],
+        "versionCode": 18,
+        "versionName": "1.0.0-beta.15.1"
+      },
+      {
+        "added": 1797058487000,
+        "apkName": "org.nekozame.tunes_17.apk",
+        "hash": "22df1baebf7eebceb629b7581ed4477bb6c0ed99973fc54193ccb1e9eb168247",
+        "hashType": "sha256",
+        "minSdkVersion": 26,
+        "nativecode": [
+          "arm64-v8a"
+        ],
+        "packageName": "org.nekozame.tunes",
+        "sig": "2625bc938ea3f58e4102191bbe47dbcf",
+        "signer": "0986cfcd0b4102d618c101de8beb6bca351441aadb3f807dcb1d67b83d6c248d",
+        "size": 52672593,
+        "targetSdkVersion": 36,
+        "uses-permission": [
+          [
+            "android.permission.INTERNET",
+            null
+          ],
+          [
+            "android.permission.WAKE_LOCK",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+            null
+          ],
+          [
+            "android.permission.READ_MEDIA_AUDIO",
+            null
+          ],
+          [
+            "android.permission.READ_EXTERNAL_STORAGE",
+            32
+          ],
+          [
+            "android.permission.WRITE_EXTERNAL_STORAGE",
+            28
+          ]
+        ],
+        "versionCode": 17,
+        "versionName": "1.0.0-beta.15"
+      },
+      {
+        "added": 1796773438000,
+        "apkName": "org.nekozame.tunes_16.apk",
+        "hash": "e1ef4afe8c04d360a7e15e97bdeaab07ece46eb2a1cd657c9ee1cf57656ff455",
+        "hashType": "sha256",
+        "minSdkVersion": 26,
+        "nativecode": [
+          "arm64-v8a"
+        ],
+        "packageName": "org.nekozame.tunes",
+        "sig": "2625bc938ea3f58e4102191bbe47dbcf",
+        "signer": "0986cfcd0b4102d618c101de8beb6bca351441aadb3f807dcb1d67b83d6c248d",
+        "size": 52117069,
+        "targetSdkVersion": 36,
+        "uses-permission": [
+          [
+            "android.permission.INTERNET",
+            null
+          ],
+          [
+            "android.permission.WAKE_LOCK",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+            null
+          ],
+          [
+            "android.permission.READ_MEDIA_AUDIO",
+            null
+          ],
+          [
+            "android.permission.READ_EXTERNAL_STORAGE",
+            32
+          ],
+          [
+            "android.permission.WRITE_EXTERNAL_STORAGE",
+            28
+          ]
+        ],
+        "versionCode": 16,
+        "versionName": "1.0.0-beta.14"
+      }
+    ]
+  }
+}

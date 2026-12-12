@@ -1,0 +1,40 @@
+{
+  "/etc/issue.net": "Debian GNU/Linux 13",
+  "antiFeatures": {
+    "NonFreeAssets": {
+      "apps": [
+        "org.nekozame.tunes"
+      ]
+    },
+    "NonFreeNet": {
+      "apps": [
+        "org.nekozame.tunes"
+      ]
+    }
+  },
+  "apksigner": "/usr/bin/apksigner",
+  "archivePolicy0": [],
+  "commandLine": [
+    "/usr/bin/fdroid update",
+    "--pretty"
+  ],
+  "disabled": [],
+  "endTimestamp": 1797063022717,
+  "failedBuilds": {},
+  "jarsigner": "/usr/lib/jvm/default-java/bin/jarsigner",
+  "keytool": "/usr/lib/jvm/default-java/bin/keytool",
+  "needsUpdate": [],
+  "noPackages": [],
+  "noUpdateCheck": [],
+  "stages": {
+    "delete_disabled_builds": 1797063015149,
+    "index.make repo": 1797063020798,
+    "prepare_apps repo": 1797063015492,
+    "process_apks": 1797063015149,
+    "read_added_date_from_all_apks": 1797063015492,
+    "remove_apks": 1797063015492,
+    "scan_repo_files": 1797063015491
+  },
+  "startTimestamp": 1797063015000,
+  "subcommand": "update"
+}
