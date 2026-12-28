@@ -1,0 +1,199 @@
+{
+  "repo": {
+    "address": "https://git.softnoise.space/fdroid/site/repo",
+    "mirrors": [
+      {
+        "isPrimary": true,
+        "url": "https://git.softnoise.space/fdroid/site/repo"
+      },
+      {
+        "url": "https://purplekairi1312.github.io/fdroid/repo"
+      }
+    ],
+    "timestamp": 1798476491000
+  },
+  "packages": {
+    "org.nekozame.tunes": {
+      "metadata": {
+        "added": 1797459981000,
+        "lastUpdated": 1798476486000,
+        "sourceCode": "https://git.softnoise.space/nekozame-tunes/"
+      },
+      "versions": {
+        "4a0aefcf37c06d75c1320d0fe05c61f6f5b976c4d3184d191fac1dda1c5902a5": null,
+        "3f95dcbbc2391c1ef8dace02d5f4f0a5da33b4389f8243684947a375f8cf7cc8": null,
+        "dd1e75e2035fa0804767d340ec2836b34f9ac2288b40389624872b1552d826e4": {
+          "added": 1798476486000,
+          "file": {
+            "name": "/org.nekozame.tunes_21.apk",
+            "sha256": "dd1e75e2035fa0804767d340ec2836b34f9ac2288b40389624872b1552d826e4",
+            "size": 53275217
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a"
+            ],
+            "versionName": "1.0.0-beta.18",
+            "versionCode": 21,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "0986cfcd0b4102d618c101de8beb6bca351441aadb3f807dcb1d67b83d6c248d"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+              },
+              {
+                "name": "android.permission.READ_MEDIA_AUDIO"
+              },
+              {
+                "name": "android.permission.READ_EXTERNAL_STORAGE",
+                "maxSdkVersion": 32
+              },
+              {
+                "name": "android.permission.WRITE_EXTERNAL_STORAGE",
+                "maxSdkVersion": 28
+              }
+            ]
+          },
+          "antiFeatures": {
+            "NonFreeAssets": {
+              "en-US": "The icon and the background picture are CC BY-NC-SA 4.0."
+            },
+            "NonFreeNet": {
+              "en-US": "Plays from YouTube Music, YouTube and SoundCloud, and asks Deezer for release dates, which aren't free services."
+            }
+          }
+        },
+        "37f14f055069170f84e0632d22f70388350e4820b3e1ed7907159d3b86f20980": {
+          "added": 1798380600000,
+          "file": {
+            "name": "/org.nekozame.tunes_20.apk",
+            "sha256": "37f14f055069170f84e0632d22f70388350e4820b3e1ed7907159d3b86f20980",
+            "size": 53254737
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a"
+            ],
+            "versionName": "1.0.0-beta.17",
+            "versionCode": 20,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "0986cfcd0b4102d618c101de8beb6bca351441aadb3f807dcb1d67b83d6c248d"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+              },
+              {
+                "name": "android.permission.READ_MEDIA_AUDIO"
+              },
+              {
+                "name": "android.permission.READ_EXTERNAL_STORAGE",
+                "maxSdkVersion": 32
+              },
+              {
+                "name": "android.permission.WRITE_EXTERNAL_STORAGE",
+                "maxSdkVersion": 28
+              }
+            ]
+          },
+          "antiFeatures": {
+            "NonFreeAssets": {
+              "en-US": "The icon and the background picture are CC BY-NC-SA 4.0."
+            },
+            "NonFreeNet": {
+              "en-US": "Plays from YouTube Music, YouTube and SoundCloud, and asks Deezer for release dates, which aren't free services."
+            }
+          }
+        },
+        "4af013bdd683f926f1109e8eda9cbd957d5b892a90c68100dd6553eb5030527a": {
+          "added": 1797459981000,
+          "file": {
+            "name": "/org.nekozame.tunes_19.apk",
+            "sha256": "4af013bdd683f926f1109e8eda9cbd957d5b892a90c68100dd6553eb5030527a",
+            "size": 52732945
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a"
+            ],
+            "versionName": "1.0.0-beta.16",
+            "versionCode": 19,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "0986cfcd0b4102d618c101de8beb6bca351441aadb3f807dcb1d67b83d6c248d"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+              },
+              {
+                "name": "android.permission.READ_MEDIA_AUDIO"
+              },
+              {
+                "name": "android.permission.READ_EXTERNAL_STORAGE",
+                "maxSdkVersion": 32
+              },
+              {
+                "name": "android.permission.WRITE_EXTERNAL_STORAGE",
+                "maxSdkVersion": 28
+              }
+            ]
+          },
+          "antiFeatures": {
+            "NonFreeAssets": {
+              "en-US": "The icon and the background picture are CC BY-NC-SA 4.0."
+            },
+            "NonFreeNet": {
+              "en-US": "Plays from YouTube Music, YouTube and SoundCloud, and asks Deezer for release dates, which aren't free services."
+            }
+          }
+        }
+      }
+    }
+  }
+}

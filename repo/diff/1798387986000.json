@@ -1,0 +1,73 @@
+{
+  "repo": {
+    "timestamp": 1798476491000
+  },
+  "packages": {
+    "org.nekozame.tunes": {
+      "metadata": {
+        "added": 1797459981000,
+        "lastUpdated": 1798476486000
+      },
+      "versions": {
+        "dc823f916801d80cc3292b558b80202fcadbc6c3bd14c68d543ac987aa62400a": null,
+        "dd1e75e2035fa0804767d340ec2836b34f9ac2288b40389624872b1552d826e4": {
+          "added": 1798476486000,
+          "file": {
+            "name": "/org.nekozame.tunes_21.apk",
+            "sha256": "dd1e75e2035fa0804767d340ec2836b34f9ac2288b40389624872b1552d826e4",
+            "size": 53275217
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a"
+            ],
+            "versionName": "1.0.0-beta.18",
+            "versionCode": 21,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "0986cfcd0b4102d618c101de8beb6bca351441aadb3f807dcb1d67b83d6c248d"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+              },
+              {
+                "name": "android.permission.READ_MEDIA_AUDIO"
+              },
+              {
+                "name": "android.permission.READ_EXTERNAL_STORAGE",
+                "maxSdkVersion": 32
+              },
+              {
+                "name": "android.permission.WRITE_EXTERNAL_STORAGE",
+                "maxSdkVersion": 28
+              }
+            ]
+          },
+          "antiFeatures": {
+            "NonFreeAssets": {
+              "en-US": "The icon and the background picture are CC BY-NC-SA 4.0."
+            },
+            "NonFreeNet": {
+              "en-US": "Plays from YouTube Music, YouTube and SoundCloud, and asks Deezer for release dates, which aren't free services."
+            }
+          }
+        }
+      }
+    }
+  }
+}
